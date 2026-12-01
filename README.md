@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 👋 Hey, I'm Nahid Hasan
@@ -51,12 +52,14 @@ mindset: "Learn → Build → Break → Improve → Repeat 🚀"
 
 <div align="center">
 
-| 🏅 Achievement                       |       🎯 Result      |
-| :----------------------------------- | :------------------: |
-| 🚀 NASA Space Apps Challenge 2025    | 🥇 Regional Champion |
-| 🤖 National AI Buildathon 2026       |      🏆 Finalist     |
-| 💡 MillionX Bangladesh AI Buildathon |      🏆 Finalist     |
-| ⚡ Infinity AI BuildFest 2026         |      🏆 Finalist     |
+| 🏅 Achievement | 🎯 Result |
+| :--- | :---: |
+| 🚀 NASA Space Apps Challenge 2025 | 🥇 Regional Champion |
+| 🤖 National AI Buildathon 2026 | 🏆 Finalist |
+| 💡 MillionX Bangladesh AI Buildathon | 🏆 Finalist |
+| ⚡ Infinity AI BuildFest 2026 | 🏆 Finalist |
+| 🌍 AI Builders Congress 2026 – DIU | 🏆 Finalist |
+| 🤖 MU AI Builders Hackathon | 🏆 Finalist |
 
 </div>
 
@@ -74,7 +77,7 @@ An interactive educational platform designed to make **space science** engaging 
 
 **Tech:** HTML • CSS • JavaScript • AI
 
-🏆 NASA Space Apps Challenge 2025
+🏆 NASA Space Apps Challenge 2025  
 🥇 Regional Champion
 
 <a href="https://nahid383.github.io/Skyglow/">
@@ -91,7 +94,7 @@ An AI-powered educational solution created for the **MillionX Bangladesh AI Buil
 
 **Tech:** AI • Web Development • APIs
 
-🏆 MillionX Bangladesh AI Buildathon
+🏆 MillionX Bangladesh AI Buildathon  
 🏆 Finalist
 
 <a href="https://github.com/nahid383/mastermoshai-millionxbangladesh-fakibazz">
@@ -110,7 +113,7 @@ A blood donor discovery platform with intelligent matching to help users find su
 
 **Tech:** React • Tailwind CSS • Supabase
 
-🔎 Smart donor matching
+🔎 Smart donor matching  
 ⚡ Modern responsive UI
 
 <a href="https://blood-finder-beta.vercel.app/">
@@ -127,7 +130,7 @@ A Java-based Pac-Man implementation demonstrating **OOP, game logic, collision d
 
 **Tech:** Java • OOP
 
-🎮 Game Development
+🎮 Game Development  
 🧠 Algorithmic Logic
 
 <a href="https://github.com/nahid383">
@@ -168,9 +171,6 @@ A Java-based Pac-Man implementation demonstrating **OOP, game logic, collision d
 
 ---
 
-
----
-
 # 🔥 Contribution Streak
 
 <div align="center">
@@ -188,9 +188,6 @@ A Java-based Pac-Man implementation demonstrating **OOP, game logic, collision d
 <img src="https://raw.githubusercontent.com/nahid383/nahid383/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
 
 </div>
-
----
-
 
 ---
 
